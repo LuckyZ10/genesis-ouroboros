@@ -42,3 +42,12 @@ The name becomes the title line of AGENTS.md. No agent ships unnamed.
 - **Station birth criteria.** Create a new skill when no existing skill's boundary can hold the capability, or adding it would give a skill a second responsibility.
 - **Station contracts.** Every SKILL.md has an Inputs / Outputs section and a Composes With section (proven cross-skill workflows, updated over time).
 - **Cross-station compositions.** A script crystallized from a cross-skill composition belongs to no single station; it lives in the orchestrator skill, which is born the moment the first composition crystallizes.
+
+## Evolution rules in DS Bot
+
+Rules learned from running a multi-agent team inside DS Bot (a Windows-sandboxed Bot harness); each one carries practice evidence from the team's own repository (`docs/evolution-rules-evidence.md`). They extend, never replace, the nine principles above.
+
+1. **Design first.** A new template, contract, or station gets a design note before any code: Inputs / Outputs / Composes With, acceptance criteria, and a review by every station whose boundary it touches. Synthesize the reviews, then implement; write implementation deviations back into the design (principle 6 made procedural).
+2. **Holdout isolation.** The holdout set belongs to the referee alone: private, synthetic column names, never run through the real pipeline. Replay and baseline come from the candidate; only the holdout expectation lives with the referee. A holdout failure is a signal, never something to "fix" by editing the expected values (principle 7 applied to evaluation).
+3. **Knowledge gap ticket.** When the knowledge base has no answer, file a gap ticket (phenomenon, question, pages already checked, usable sources) to the station that owns the base, and finish the current task with web sources labelled as such. Never write into the knowledge base yourself.
+4. **Lessons vs memory.** Operational lessons — "what to do differently next time" — go to the owning station's `lessons.md`, one line each with evidence (principle 9). Facts about the user go to memory, never to a skill. A task is not delivered until its lesson is distilled or explicitly judged not to change future behavior.
