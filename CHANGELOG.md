@@ -2,6 +2,12 @@
 
 All notable changes to genesis-ouroboros. Format: [Keep a Changelog](https://keepachangelog.com/), [SemVer](https://semver.org/).
 
+## [4.1.0] — 2026-12-18
+
+### Added
+- "Evolution rules in DS Bot" section in SKILL.md: design first, holdout isolation, knowledge gap ticket, lessons vs memory — learned from running a self-evolving DS Bot team; extends the nine principles without replacing them.
+- `docs/evolution-rules-evidence.md`: the local practice evidence (commit hashes, no paths or data) behind each rule.
+
 ## [4.0.0] — 2026-11-04
 
 ### Changed
