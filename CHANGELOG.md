@@ -2,6 +2,11 @@
 
 All notable changes to genesis-ouroboros. Format: [Keep a Changelog](https://keepachangelog.com/), [SemVer](https://semver.org/).
 
+## [4.3.0] — 2026-12-21
+
+### Added
+- `docs/channel-dossier-generator.md`: the deterministic channel-dossier generator pattern — computed-only statistics, no timestamps, byte-identical reruns, redaction gate that refuses to write.
+
 ## [4.2.0] — 2026-12-21
 
 ### Added
