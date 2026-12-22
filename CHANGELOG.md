@@ -2,6 +2,11 @@
 
 All notable changes to genesis-ouroboros. Format: [Keep a Changelog](https://keepachangelog.com/), [SemVer](https://semver.org/).
 
+## [4.2.0] — 2026-12-21
+
+### Added
+- `docs/teach-once-page.md`: the "teach once" page pattern — system pre-fills first, only uncertain items flagged, one-click acceptance, append-only decisions, source of truth via PR only, redaction gate.
+
 ## [4.1.0] — 2026-12-18
 
 ### Added
